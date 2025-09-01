@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>tarjeta de usuario</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        margin: 16px;
+      }
+      #user_card {
+        width: 800px;
+        height: 500px;
+        box-shadow: 0rem 5px 15px #3a313188;
+        border-radius: 16px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      #user_card_1 {
+        background-color: #ec88b4;
+        flex: 1;
+        position: relative;
+      }
+      #user_card_2 {
+        flex: 3;
+        padding-top: 128px;
+        padding-left: 32px;
+        padding-right: 32px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+      }
+      #user_card_1 > img {
+        width: 160px;
+        border-radius: 50%;
+        border: 10px solid white;
+        position: absolute;
+        top: 50%;
+        left: 5%;
+      }
+      #editar_perfil {
+        height: 32px;
+        border-radius: 10px;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="user_card">
+      <div id="user_card_1">
+        <img src="img/imagen.jpg" alt="Daniela">
+      </div>
+      <div id="user_card_2">
+        <h1>Daniela Castro Osorio</h1>
+        <h4>Bogota, Colombia</h4>
+        <p>Estudiante</p>
+        <p>
+          Me apasiona aprender y actualmente estoy estudiando programación
+          Frontend en Forge, además de inglés y francés. Cuando no estoy
+          dedicada a mis estudios, trabajo en mi emprendimiento de ropa femenina
+        </p>
+        <div>
+          <button id="editar_perfil">Editar perfil</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
